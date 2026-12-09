@@ -1,4 +1,4 @@
-# Hi, I'm Dmitry Nakhmanovich 👋
+# Hi, I'm Dmitry
 
 **Python Backend & AI Automation Developer** · 1st-year Software Engineering student at **HSE University (НИУ ВШЭ, Программная инжерия ДРИП)**, Moscow · English **B2**
 
